@@ -11,8 +11,15 @@ Instalação normal incluindo o pgAdmin, que permite ter uma UI sobre a BD.
 ## [Android Studio](https://developer.android.com/studio)
 Deve ser instalado o Android Studio e o Android Virtual Device.
 
+![image](https://github.com/specs-feup/mutation-testing-v2/assets/52453479/79aa8535-f331-4a2b-8c39-476c953e2143)
+
+![image](https://github.com/specs-feup/mutation-testing-v2/assets/52453479/aa8ee7af-a2ee-43f6-a5d2-7e16d2b3a9f8)
+
+![image](https://github.com/specs-feup/mutation-testing-v2/assets/52453479/c1ef705e-272a-4e8a-a34e-923825f9e8d7)
+
+
 ## [IntelliJ](https://www.jetbrains.com/idea/)
-Instalação normal.
+Instalação normal (next->next->finish).
 
 # Setup
 Será necessario fazer a alteração do ficheiro de config presente [aqui](https://github.com/specs-feup/mutation-testing-v2/blob/main/Mutation_Testing_Backend/src/main/resources/application.properties).
